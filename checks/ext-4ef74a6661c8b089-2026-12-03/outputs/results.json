@@ -1,0 +1,16 @@
+{
+  "ex1_reissner_nordstrom_agrees": 1,
+  "ex2_hairy_l1_agrees": 1,
+  "ex3_hayward_agrees": 1,
+  "ex4_eeh_mu1_agrees": 1,
+  "ex5_mog_agrees": 1,
+  "examples_agreeing": 5,
+  "max_abs_dev_first_order_coef_from_half": 0.002503,
+  "n_random_g_neg": 177,
+  "n_random_g_pos": 183,
+  "test_passed": 1,
+  "violations_alpha_0p5_neg": 12,
+  "violations_alpha_0p5_pos": 0,
+  "violations_small_alpha_neg": 0,
+  "violations_small_alpha_pos": 0
+}
